@@ -11,7 +11,7 @@ Team Name: GitCats!
   
   Ethan Brenize: etb102@pitt.edu
 
-An analysis of Pittsburgh neighborhoods based on the metric of driving safety
+This project analyzes the Pittsburgh neighborhoods based on the metric of driving safety using the following datasets. 
 
 Data Sets:
 
