@@ -15,7 +15,7 @@ This project analyzes the Pittsburgh neighborhoods based on the metric of drivin
 
 Data Sets:
 
-  [City of Pittsburgh Traffic Count](https://data.wprdc.org/dataset/traffic-count-data-city-of-pittsburgh) - This dataset provides data from different traffic studies performed in the city of Pittsburgh 
+  [City of Pittsburgh Traffic Count](https://data.wprdc.org/dataset/traffic-count-data-city-of-pittsburgh/resource/6dfd4f8f-cbf5-4917-a5eb-fd07f4403167) - This dataset provides data from different traffic studies performed in the city of Pittsburgh 
 
   [Allegheny County Crash Data](https://data.wprdc.org/dataset/allegheny-county-crash-data) - This data provides a record of car crashes that have occurred in Pittsburgh and the cordinates of where they occurred.
 
