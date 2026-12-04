@@ -3,6 +3,7 @@
 Big Ideas Final Project repo
 
 Team Name: GitCats!
+    Canvas Group Number 40
 
 
   Prerna Barve: ppb13@pitt.edu
